@@ -6,9 +6,9 @@ The selected raw-price XGBoost model achieves validation MAE of £54,646, tempor
 
 ## What is included
 
-- Website and ML pipeline source code, configuration and tests.
+- Website and ML pipeline source code and configuration.
 - Aggregate evaluation tables, analysis findings and report figures.
-- The report PDF, [matching text source](reports/Submission_Report.md) and [PDF generator](scripts/build_submission_report.py).
+- The report PDF and [matching text source](reports/Submission_Report.md).
 - A manifest recording the original inference artifacts and their hashes.
 
 **All website runtime assets are included**, using Git LFS for the property data, nine trained models and fitted preprocessing. A clone with Git LFS installed can run the website after installing Python dependencies. No training or separate data download is needed for the website.
@@ -122,24 +122,14 @@ This copies the prepared feature data, preprocessing, configuration and nine ori
 
 Then launch Streamlit using the command above.
 
-## Tests and report generation
-
-```bash
-.venv/bin/python -m unittest discover -s tests
-.venv/bin/python scripts/build_submission_report.py
-```
-
-The full test suite includes pipeline integration checks requiring original training outputs as well as the included website assets. See the [analysis input reference](docs/guides/ANALYSIS_INPUTS.md) for the clone-supported checks. Tests do not run dataset-scale training. Report generation uses the included summary tables and figures and does not retrain models.
-
 ## Layout and results
 
 | Path | Purpose |
 | --- | --- |
 | `website_files/` | Canonical UI, inference backend and runtime configuration |
 | `app.py` | Root Streamlit launcher |
-| `scripts/` | Processing, training, analysis and report generation |
-| `tests/` | Pipeline and website regression checks |
-| `ui/` | Original pipeline backend used by reference tests |
+| `scripts/` | Processing, training and analysis |
+| `ui/` | Original pipeline backend retained for reference |
 | `reports/` | Findings, aggregate tables and figures |
 | `docs/guides/` | Training, evaluation and UI guides |
 | `data/`, `runs/` | Ignored local pipeline outputs |

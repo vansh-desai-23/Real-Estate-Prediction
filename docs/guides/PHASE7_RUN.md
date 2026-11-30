@@ -20,11 +20,10 @@ Open [localhost:8501](http://localhost:8501). The root `app.py` delegates to `we
 
 These estimates are historical. The positions represent postcodes, and markers can overlap. The basemap needs internet access. The nearby-estimate table can be used offline. See the [evaluation findings](../../reports/phase6/findings.md) for observed coverage and limits.
 
-## Checks and report figures
+## Report figures
 
 ```bash
-.venv/bin/python -m unittest discover -s tests -p 'test_ui.py'
 .venv/bin/python scripts/plot_phase7.py
 ```
 
-Six automated UI tests cover prediction parity, historical comparables, search constraints and bounds, full counts for large result sets, holdout-only search and estimate state. Browser layout and WebGL rendering require a visual check. The report figures are the [efficiency chart](../../reports/phase7/efficiency.png) and [feature analysis chart](../../reports/phase7/feature_analysis.png).
+The report figures are the [efficiency chart](../../reports/phase7/efficiency.png) and [feature analysis chart](../../reports/phase7/feature_analysis.png).

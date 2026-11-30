@@ -5,10 +5,7 @@
 The repository includes website runtime data, nine fitted models, preprocessing, report figures, aggregate CSVs and `reports/phase6/evaluate.json`. It supports website inference without training.
 
 - Launch: follow the [README](../../README.md#clone-and-run-the-website).
-- Rebuild the report: install `requirements.txt` and `requirements-report.txt`, then run `.venv/bin/python scripts/build_submission_report.py`.
 - Inspect performance: [benchmark](../../reports/phase5/benchmark.csv), [holdout metrics](../../reports/phase6/heldout_metrics.csv), [evaluation JSON](../../reports/phase6/evaluate.json), [price-tail summary](../../reports/phase6/price_percentile_errors.csv), [seen-property errors](../../reports/phase6/seen_property_errors.csv), [unusual-sale counts](../../reports/phase6/unusual_sale_counts.csv), and [examples](../../reports/phase6/unusual_sale_examples.csv).
-- Website state regression tests run with `.venv/bin/python -m unittest discover -s tests -p test_estimate_state.py` using the included runtime assets.
-- The full `tests/` suite also contains pipeline integration tests and is intended for the full local project. A website-only clone is not expected to satisfy tests that explicitly inspect original `data/` and `runs/` paths.
 
 ## Full-pipeline commands
 
@@ -57,4 +54,4 @@ Required inputs are `frozen.json`, all final `train/*/*/complete.json` records a
 
 See the [README reproduction sequence](../../README.md#optional-full-pipeline-reproduction), [training guide](PHASE5_RUN.md) and [evaluation guide](PHASE6_RUN.md). These need the raw bundles, processed training inputs and generated experiment outputs. Ablation and feature-selection runs fit models and can take hours.
 
-The included findings summarize completed original analyses. The original `explain.json`, per-fit follow-up JSONs and run logs are not supplied; their absence does not prevent website use or rebuilding the canonical report from the included summaries.
+The included findings summarize completed original analyses. The original `explain.json`, per-fit follow-up JSONs and run logs are not supplied; their absence does not prevent website use or reading the included report and summaries.

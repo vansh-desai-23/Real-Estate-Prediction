@@ -21,7 +21,7 @@ def main():
     run=(root/args.run).resolve()
     required=[run/'train_original_xgboost-raw-0_test.npz',run/'train_original_xgboost-raw-0_geographic.npz',args.output_root/'website_files/data/features.parquet',run/'explain.json',run/'intervals_test.npz',run/'intervals_geographic.npz',root/'data/phase4/features.parquet']
     for p in required:
-        if not p.exists():parser.error(f'Missing original analysis input: {p}. This command requires original run assets; it is not needed to launch the demo or rebuild the report.')
+        if not p.exists():parser.error(f'Missing original analysis input: {p}. This command requires original run assets; it is not needed to launch the demo or read the included report.')
     def write(name,rows):
         with (out/name).open('w') as f:
             w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)

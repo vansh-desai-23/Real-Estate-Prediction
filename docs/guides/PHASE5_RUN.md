@@ -22,7 +22,6 @@ The matrix covers the global and historical neighbourhood medians, simple ordina
 
 ```bash
 .venv/bin/python scripts/phase5.py status
-.venv/bin/python -m unittest discover -s tests -p 'test_phase5.py' -v
 ```
 
 Each experiment writes its log, leaderboard, PCA variance report, environment metadata and per-job state under `runs/phase5/`. Completed jobs include the model, validation predictions, metrics, settings and timings. Failed jobs have an `error.txt` file. A failed model job lets independent jobs continue, then causes the stage to exit unsuccessfully. A shared setup failure stops the stage immediately.

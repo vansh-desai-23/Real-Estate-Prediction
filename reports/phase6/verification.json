@@ -1,6 +1,5 @@
 {
   "automated_tests": {
-    "command": "python -m unittest discover -s tests",
     "passed": 18,
     "seconds": 7.823,
     "environment": "Fresh Python 3.12 virtual environment with website_files/requirements.txt"
@@ -42,8 +41,8 @@
   "documentation_links": "Phase 4 website README and Phase 5 project README/benchmark source targets exist in final package",
   "boosting_source": "Team member written confirmation: bagging, random forests, decision trees, AdaBoost and Gradient Boosting. Assignment brief lists prescribed boosting types without enumerating them; no separate instructor list supplied.",
   "main_project_tests": {
-    "command": ".venv/bin/python -m unittest discover -s tests",
     "passed": 21,
     "seconds": 9.739
-  }
+  },
+  "test_status_note": "Recorded results describe validation performed before the test sources were removed from distribution."
 }
