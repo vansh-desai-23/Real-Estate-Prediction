@@ -1,0 +1,196 @@
+{
+  "duplicates": [
+    {
+      "key_type": "linked_transaction_id",
+      "unique_keys": 22449587,
+      "source_rows": 22449587,
+      "extra_rows": 0,
+      "duplicate_keys": 0
+    },
+    {
+      "key_type": "raw_epc_lmk_key",
+      "unique_keys": 26979573,
+      "source_rows": 26979573,
+      "extra_rows": 0,
+      "duplicate_keys": 0
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "no_prior_certificate",
+      "transactions": 11208804
+    },
+    {
+      "decision": "keep",
+      "transactions": 10722890
+    },
+    {
+      "decision": "certificate_older_than_10_years",
+      "transactions": 405932
+    },
+    {
+      "decision": "property_class_conflict",
+      "transactions": 109584
+    },
+    {
+      "decision": "ambiguous_property_identity",
+      "transactions": 2369
+    },
+    {
+      "decision": "invalid_certificate_chronology",
+      "transactions": 8
+    }
+  ],
+  "recovery": [
+    {
+      "decision": "keep",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": false,
+      "transactions": 14893,
+      "min_age_days": 1,
+      "median_age_days": 328.0,
+      "max_age_days": 3651
+    },
+    {
+      "decision": "ambiguous_property_identity",
+      "certificate_replaced": false,
+      "original_certificate_not_prior": true,
+      "transactions": 1199,
+      "min_age_days": null,
+      "median_age_days": null,
+      "max_age_days": null
+    },
+    {
+      "decision": "property_class_conflict",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": false,
+      "transactions": 324,
+      "min_age_days": 1,
+      "median_age_days": 547.5,
+      "max_age_days": 3646
+    },
+    {
+      "decision": "certificate_older_than_10_years",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": false,
+      "transactions": 626,
+      "min_age_days": 3654,
+      "median_age_days": 4347.0,
+      "max_age_days": 5799
+    },
+    {
+      "decision": "ambiguous_property_identity",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": false,
+      "transactions": 5,
+      "min_age_days": 15,
+      "median_age_days": 20.0,
+      "max_age_days": 746
+    },
+    {
+      "decision": "invalid_certificate_chronology",
+      "certificate_replaced": false,
+      "original_certificate_not_prior": false,
+      "transactions": 7,
+      "min_age_days": 212,
+      "median_age_days": 823.0,
+      "max_age_days": 3463
+    },
+    {
+      "decision": "keep",
+      "certificate_replaced": false,
+      "original_certificate_not_prior": false,
+      "transactions": 10380704,
+      "min_age_days": 1,
+      "median_age_days": 239.0,
+      "max_age_days": 3653
+    },
+    {
+      "decision": "keep",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": true,
+      "transactions": 327293,
+      "min_age_days": 1,
+      "median_age_days": 1281.0,
+      "max_age_days": 3653
+    },
+    {
+      "decision": "certificate_older_than_10_years",
+      "certificate_replaced": false,
+      "original_certificate_not_prior": false,
+      "transactions": 401682,
+      "min_age_days": 3653,
+      "median_age_days": 4274.0,
+      "max_age_days": 5861
+    },
+    {
+      "decision": "property_class_conflict",
+      "certificate_replaced": false,
+      "original_certificate_not_prior": false,
+      "transactions": 102989,
+      "min_age_days": 1,
+      "median_age_days": 362.0,
+      "max_age_days": 3653
+    },
+    {
+      "decision": "property_class_conflict",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": true,
+      "transactions": 6271,
+      "min_age_days": 1,
+      "median_age_days": 2275.0,
+      "max_age_days": 3653
+    },
+    {
+      "decision": "no_prior_certificate",
+      "certificate_replaced": false,
+      "original_certificate_not_prior": true,
+      "transactions": 11208804,
+      "min_age_days": null,
+      "median_age_days": null,
+      "max_age_days": null
+    },
+    {
+      "decision": "certificate_older_than_10_years",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": true,
+      "transactions": 3624,
+      "min_age_days": 3653,
+      "median_age_days": 3739.0,
+      "max_age_days": 5679
+    },
+    {
+      "decision": "ambiguous_property_identity",
+      "certificate_replaced": false,
+      "original_certificate_not_prior": false,
+      "transactions": 989,
+      "min_age_days": 1,
+      "median_age_days": 215.0,
+      "max_age_days": 2698
+    },
+    {
+      "decision": "ambiguous_property_identity",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": true,
+      "transactions": 176,
+      "min_age_days": 52,
+      "median_age_days": 2674.5,
+      "max_age_days": 4488
+    },
+    {
+      "decision": "invalid_certificate_chronology",
+      "certificate_replaced": true,
+      "original_certificate_not_prior": true,
+      "transactions": 1,
+      "min_age_days": 497,
+      "median_age_days": 497.0,
+      "max_age_days": 497
+    }
+  ],
+  "validation": {
+    "clean_rows": 10722890,
+    "unique_transactions": 10722890,
+    "invalid_chronology": 0,
+    "invalid_target": 0
+  }
+}

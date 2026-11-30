@@ -1,0 +1,51 @@
+{
+  "alpha": 0.1,
+  "radius_gbp": 136467.65625,
+  "calibration_rows": 70731,
+  "calibration_period": "2022 temporal holdout; no longer an untouched interval-test set",
+  "warning": "Time/spatial shift violates exchangeability; nominal 90% coverage is not guaranteed.",
+  "test": {
+    "rows": 50083,
+    "coverage": 0.8854301858914202,
+    "mean_width_gbp": 269292.75790277985,
+    "price_bands": {
+      "0": {
+        "rows": 2228,
+        "coverage": 0.9775583482944344,
+        "mean_width_gbp": 236261.8299290984
+      },
+      "1": {
+        "rows": 38405,
+        "coverage": 0.9581564900403593,
+        "mean_width_gbp": 270312.6971445877
+      },
+      "2": {
+        "rows": 9450,
+        "coverage": 0.5681481481481482,
+        "mean_width_gbp": 272935.3125
+      }
+    }
+  },
+  "geographic": {
+    "rows": 2568,
+    "coverage": 0.793613707165109,
+    "mean_width_gbp": 271508.9523720429,
+    "price_bands": {
+      "0": {
+        "rows": 115,
+        "coverage": 0.9826086956521739,
+        "mean_width_gbp": 259997.33461277175
+      },
+      "1": {
+        "rows": 1937,
+        "coverage": 0.9168817759421787,
+        "mean_width_gbp": 271812.4289937726
+      },
+      "2": {
+        "rows": 516,
+        "coverage": 0.28875968992248063,
+        "mean_width_gbp": 272935.3125
+      }
+    }
+  }
+}

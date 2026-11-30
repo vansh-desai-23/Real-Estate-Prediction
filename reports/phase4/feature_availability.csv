@@ -1,0 +1,5 @@
+split,rows,masked_coordinates,no_local_history
+test,120814,682,2
+validation,87487,319,20
+geographic,44817,269,44817
+train,699926,3697,13520

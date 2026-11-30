@@ -1,0 +1,6 @@
+{
+  "rows": 10722890,
+  "monthly_quarterly_geographic_counts_reconcile": true,
+  "seasonality_months": 12,
+  "geography_uses_postcode_representative_coordinates": true
+}

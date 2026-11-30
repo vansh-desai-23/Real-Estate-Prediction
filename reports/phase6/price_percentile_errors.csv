@@ -1,0 +1,5 @@
+holdout,price_group,cutoff_gbp,sales,mae_gbp,rule
+test,Bottom 5%,105000.0,6386,31486.306100503054,actual <= cutoff
+test,Top 5%,835000.0,6074,360129.237287002,actual >= cutoff
+geographic,Bottom 5%,107350.0,305,57337.03846055328,actual <= cutoff
+geographic,Top 5%,840150.0000000001,305,534895.4745901639,actual >= cutoff

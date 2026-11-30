@@ -1,0 +1,6 @@
+{
+  "job": "train/original/xgboost-raw-0",
+  "selection_metric": "2021 validation MAE",
+  "validation_mae": 54645.81650430028,
+  "model_sha256": "5428f3a7dd95f939d9836aab5689477176a426536ccc58040f4b99232835ae3c"
+}

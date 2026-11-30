@@ -1,0 +1,14 @@
+{
+  "split_rows": {
+    "train": 699926,
+    "validation": 87487,
+    "test": 120814,
+    "geographic": 44817
+  },
+  "total_rows": 953044,
+  "unique_transactions": 953044,
+  "history_lag_violations": 0,
+  "raw_features": 94,
+  "encoded_features": 292,
+  "all_encoded_values_finite": true
+}

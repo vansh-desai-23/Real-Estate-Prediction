@@ -1,0 +1,4 @@
+# Runtime assets download automatically on clone with Git LFS installed.
+website_files/data/*.parquet filter=lfs diff=lfs merge=lfs -text
+website_files/models/*.joblib filter=lfs diff=lfs merge=lfs -text
+website_files/config/preprocessing.json filter=lfs diff=lfs merge=lfs -text

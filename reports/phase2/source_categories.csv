@@ -1,0 +1,27 @@
+field,value,rows
+classt,12,5436619
+classt,11,17012968
+propertytype,T,6931213
+propertytype,S,6162021
+propertytype,F,4311208
+propertytype,D,5045145
+duration,L,5478821
+duration,F,16970446
+duration,U,320
+oldnew,N,20005589
+oldnew,Y,2443998
+epc_property_type,Flat,7700386
+epc_property_type,Park home,13813
+epc_property_type,House,16310441
+epc_property_type,Bungalow,2292051
+epc_property_type,Maisonette,662882
+epc_tenure,rental (social),3408472
+epc_tenure,,581536
+epc_tenure,Rented (private),1507707
+epc_tenure,Owner-occupied,3150415
+epc_tenure,Not defined - use in the case of a new dwelling for which the intended tenure in not known. It is not to be used for an existing dwelling,855107
+epc_tenure,rental (private),4116067
+epc_tenure,unknown,1385503
+epc_tenure,owner-occupied,10355880
+epc_tenure,Rented (social),1410224
+epc_tenure,NO DATA!,208662

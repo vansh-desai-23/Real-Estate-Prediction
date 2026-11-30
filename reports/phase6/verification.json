@@ -1,0 +1,49 @@
+{
+  "automated_tests": {
+    "command": "python -m unittest discover -s tests",
+    "passed": 18,
+    "seconds": 7.823,
+    "environment": "Fresh Python 3.12 virtual environment with website_files/requirements.txt"
+  },
+  "dependency_check": {
+    "command": "python -m pip check",
+    "result": "No broken requirements found"
+  },
+  "browser_checks": [
+    "invalid postcode rejected",
+    "B11 search returns 9 matches",
+    "property selection",
+    "model switching clears previous estimate",
+    "property change clears previous estimate",
+    "raw XGBoost B113FN estimate 138645 GBP",
+    "LightGBM same property estimate 122137 GBP",
+    "calibrated range raw XGBoost only",
+    "coverage explanation",
+    "top-three comparison",
+    "map basemap and colored markers render",
+    "1000 nearby model estimates",
+    "model switch away and back keeps estimate hidden until requested",
+    "property switch away and back keeps estimate hidden until requested"
+  ],
+  "assets": "All original manifest SHA-256 entries verified; frozen model unchanged",
+  "metric_reconciliation": "72 heldout rows across MAE, RMSE, R2, median APE, log RMSE and signed bias match evaluate.json",
+  "training_runs": 0,
+  "heavy_analysis_required": false,
+  "report_presentation": {
+    "font": "Carlito regular and bold, embedded",
+    "team_members": 5,
+    "theme": "Numbered black headings, thin table rules, white pages",
+    "pages": 21,
+    "visual_review": "All pages rendered and inspected; no blank spillover pages",
+    "figures": "Six figures regenerated from saved results with larger labels; existing website screenshot reused",
+    "scope": "Explains MAE, deterministic property sampling, temporal features and leakage controls, encoding, log-target back-transformation, ablation and TreeSHAP. Findings and method steps use bullet points."
+  },
+  "selection_regression_tests": "Model and property round trips clear the stored estimate; ordinary same-selection reruns retain it",
+  "documentation_links": "Phase 4 website README and Phase 5 project README/benchmark source targets exist in final package",
+  "boosting_source": "Team member written confirmation: bagging, random forests, decision trees, AdaBoost and Gradient Boosting. Assignment brief lists prescribed boosting types without enumerating them; no separate instructor list supplied.",
+  "main_project_tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests",
+    "passed": 21,
+    "seconds": 9.739
+  }
+}

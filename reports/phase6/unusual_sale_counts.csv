@@ -1,0 +1,7 @@
+holdout,period,flag,sales
+test,2023,above_model_interval,3780
+test,2023,below_model_interval,1958
+test,2023,within_interval,44345
+geographic,2023,above_model_interval,442
+geographic,2023,below_model_interval,88
+geographic,2023,within_interval,2038

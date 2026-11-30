@@ -1,0 +1,37 @@
+# Local environments, credentials and tool state
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Source datasets and all generated training artifacts (kept locally)
+/857911_bundle_*/
+/data/
+/runs/
+
+# Superseded submission bundles and local planning notes
+/exports/
+/work.md
+/phases.md
+/docs/maintenance/
+/docs/assignment/
+
+# Large row-level diagnostic outputs; aggregate tables and figures stay tracked
+/reports/phase2/exclusions_by_segment.csv
+/reports/phase3/postcode_map.csv
+
+# Temporary output
+/tmp/
+*.log
+*.partial

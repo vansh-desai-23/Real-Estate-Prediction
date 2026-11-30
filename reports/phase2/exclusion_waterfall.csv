@@ -1,0 +1,7 @@
+decision,transactions
+no_prior_certificate,11208804
+keep,10722890
+certificate_older_than_10_years,405932
+property_class_conflict,109584
+ambiguous_property_identity,2369
+invalid_certificate_chronology,8

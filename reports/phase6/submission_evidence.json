@@ -1,0 +1,16 @@
+{
+  "searchable_rows": 99973,
+  "bundle_rows": 126909,
+  "percentile_rows_independently_recomputed": 4,
+  "seen_property_source": "Original phase4 features joined by transaction ID to saved temporal predictions",
+  "interval_example_rule": "First transaction ID per above/below flag and holdout; identifiers omitted; 2023 only",
+  "explanation_source": "runs/phase6/4bc096eda246/explain.json",
+  "pdp_decoding": {
+    "median": 85.0,
+    "scale": 44.054238158257164,
+    "formula": "floor_area_m2 = encoded_grid * scale + median"
+  },
+  "training_threads": 2,
+  "hardware_specification": "Not recorded in the original run manifest",
+  "timing": "Single-run time.monotonic wall time; batched predictions, not browser latency"
+}

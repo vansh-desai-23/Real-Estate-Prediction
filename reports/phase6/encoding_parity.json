@@ -1,0 +1,13 @@
+{
+  "sample": "First 200 selectable transaction IDs per holdout, ordered by split and transaction ID",
+  "rows": 400,
+  "vectors_matching_before": 1,
+  "predictions_changed_over_one_gbp": 395,
+  "median_absolute_prediction_change_gbp": 12368.65625,
+  "maximum_absolute_prediction_change_gbp": 247471.75,
+  "vectors_matching_after": 400,
+  "frozen_model_sha256": "5428f3a7dd95f939d9836aab5689477176a426536ccc58040f4b99232835ae3c",
+  "frozen_hash_unchanged": true,
+  "reference": "Original phase4 numeric/values/transform functions; DuckDB fetchnumpy masked categories; median imputation",
+  "map_batch_rows_verified": 1000
+}

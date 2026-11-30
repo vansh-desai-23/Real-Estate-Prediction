@@ -1,0 +1,17 @@
+decision,certificate_replaced,original_certificate_not_prior,transactions,min_age_days,median_age_days,max_age_days
+keep,True,False,14893,1,328.0,3651
+ambiguous_property_identity,False,True,1199,,,
+property_class_conflict,True,False,324,1,547.5,3646
+certificate_older_than_10_years,True,False,626,3654,4347.0,5799
+ambiguous_property_identity,True,False,5,15,20.0,746
+invalid_certificate_chronology,False,False,7,212,823.0,3463
+keep,False,False,10380704,1,239.0,3653
+keep,True,True,327293,1,1281.0,3653
+certificate_older_than_10_years,False,False,401682,3653,4274.0,5861
+property_class_conflict,False,False,102989,1,362.0,3653
+property_class_conflict,True,True,6271,1,2275.0,3653
+no_prior_certificate,False,True,11208804,,,
+certificate_older_than_10_years,True,True,3624,3653,3739.0,5679
+ambiguous_property_identity,False,False,989,1,215.0,2698
+ambiguous_property_identity,True,True,176,52,2674.5,4488
+invalid_certificate_chronology,True,True,1,497,497.0,497

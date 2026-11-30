@@ -1,0 +1,14 @@
+{
+  "seed": 2026,
+  "threads": 2,
+  "ram_gb": 4,
+  "batch_rows": 5000,
+  "pilot_rows": 5000,
+  "tune_rows": 50000,
+  "validation_rows_pilot": 2000,
+  "validation_rows_tune": 20000,
+  "pca_variance": 0.95,
+  "targets": ["log", "raw"],
+  "representations": ["original", "pca"],
+  "models": ["median", "neighbourhood", "ols", "ridge", "tree", "forest", "adaboost", "gradient_boosting", "xgboost", "lightgbm", "catboost"]
+}
